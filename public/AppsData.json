@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://img.icons8.com/clouds/100/instagram-new--v3.png",
+    "title": "Instagram: Capture & Share Memories",
+    "companyName": "VisionWorks",
+    "id": 1,
+    "description": "Capture, edit, and share your best moments instantly.",
+    "size": 56,
+    "reviews": 12400,
+    "ratingAvg": 4.6,
+    "downloads": 2900000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 8700 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/dusk/64/todoist.png",
+    "title": "Todoist: Organize Your Life",
+    "companyName": "Orion Systems",
+    "id": 2,
+    "description": "Organize your daily life and manage projects effectively.",
+    "size": 42,
+    "reviews": 9800,
+    "ratingAvg": 4.3,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 2900 },
+      { "name": "5 star", "count": 4800 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/plasticine/100/myfitnesspal.png",
+    "title": "MyFitnessPal: Track Your Fitness Progress",
+    "companyName": "ActivePulse",
+    "id": 3,
+    "description": "Track your workouts and monitor your fitness progress.",
+    "size": 80,
+    "reviews": 21500,
+    "ratingAvg": 4.8,
+    "downloads": 5300000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 11700 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/bubbles/100/evernote.png",
+    "title": "Evernote: Quick Notes & Organize Ideas",
+    "companyName": "MindWave",
+    "id": 4,
+    "description": "Jot down quick notes and organize your ideas effortlessly.",
+    "size": 25,
+    "reviews": 6400,
+    "ratingAvg": 4.1,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 1700 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/bubbles/100/airbnb.png",
+    "title": "Airbnb: Plan Your Perfect Vacation",
+    "companyName": "GlobeTrek",
+    "id": 5,
+    "description": "Plan and book your perfect vacation on the go.",
+    "size": 60,
+    "reviews": 18700,
+    "ratingAvg": 4.5,
+    "downloads": 4700000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 10700 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/bubbles/100/uber-eats-app.png",
+    "title": "Uber Eats: Discover & Order Delicious Meals",
+    "companyName": "EatSmart Inc.",
+    "id": 6,
+    "description": "Discover recipes and order food from your favorite restaurants.",
+    "size": 75,
+    "reviews": 35500,
+    "ratingAvg": 4.7,
+    "downloads": 6800000,
+    "ratings": [
+      { "name": "1 star", "count": 1100 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 7100 },
+      { "name": "5 star", "count": 22800 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/clouds/100/amazon--v2.png",
+    "title": "Amazon: Smart Online Shopping",
+    "companyName": "UrbanTech",
+    "id": 7,
+    "description": "Shop online for thousands of products at unbeatable prices.",
+    "size": 90,
+    "reviews": 44200,
+    "ratingAvg": 4.4,
+    "downloads": 12500000,
+    "ratings": [
+      { "name": "1 star", "count": 1900 },
+      { "name": "2 star", "count": 2700 },
+      { "name": "3 star", "count": 5200 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 24300 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/3d-fluency/94/spotify.png",
+    "title": "Spotify: Stream Unlimited Songs",
+    "companyName": "HarmonySoft",
+    "id": 8,
+    "description": "Stream unlimited songs and create your own playlists.",
+    "size": 95,
+    "reviews": 50500,
+    "ratingAvg": 4.9,
+    "downloads": 22000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2900 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 38100 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/external-tal-revivo-green-tal-revivo/36/external-coursera-an-online-learning-platform-offers-massive-open-courses-logo-green-tal-revivo.png",
+    "title": "Coursera: Online Courses & Certifications",
+    "companyName": "SmartEd",
+    "id": 9,
+    "description": "Access hundreds of online courses and certifications.",
+    "size": 68,
+    "reviews": 29900,
+    "ratingAvg": 4.6,
+    "downloads": 4100000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 6100 },
+      { "name": "5 star", "count": 19500 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/external-tal-revivo-tritone-tal-revivo/32/external-save-your-coins-to-closed-based-technology-crypto-tritone-tal-revivo.png",
+    "title": "Coinbase: Secure Crypto Management",
+    "companyName": "BlockSecure",
+    "id": 10,
+    "description": "Securely buy, sell, and manage your cryptocurrency portfolio.",
+    "size": 85,
+    "reviews": 22300,
+    "ratingAvg": 4.2,
+    "downloads": 3600000,
+    "ratings": [
+      { "name": "1 star", "count": 1400 },
+      { "name": "2 star", "count": 1900 },
+      { "name": "3 star", "count": 4100 },
+      { "name": "4 star", "count": 5900 },
+      { "name": "5 star", "count": 9900 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/dusk/64/small-smile.png",
+    "title": "Headspace: Meditation & Mindfulness",
+    "companyName": "CalmSpace",
+    "id": 11,
+    "description": "Meditation and mindfulness for a calmer, happier you.",
+    "size": 48,
+    "reviews": 15700,
+    "ratingAvg": 4.8,
+    "downloads": 5100000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 9600 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/plasticine/100/accuweather.png",
+    "title": "AccuWeather: Real-Time Weather Updates",
+    "companyName": "SkyTech",
+    "id": 12,
+    "description": "Get real-time weather updates and forecasts worldwide.",
+    "size": 30,
+    "reviews": 9100,
+    "ratingAvg": 4.0,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 2100 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/plasticine/100/kindle.png",
+    "title": "Kindle: Read & Discover Books",
+    "companyName": "Readify",
+    "id": 13,
+    "description": "Read and discover thousands of books across all genres.",
+    "size": 88,
+    "reviews": 18400,
+    "ratingAvg": 4.7,
+    "downloads": 3900000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 10200 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/48/snapseed.png",
+    "title": "Snapseed: Advanced Editing Tools",
+    "companyName": "PixelLabs",
+    "id": 14,
+    "description": "Professional photo editing with advanced tools and filters.",
+    "size": 120,
+    "reviews": 27000,
+    "ratingAvg": 4.5,
+    "downloads": 6200000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1600 },
+      { "name": "3 star", "count": 4900 },
+      { "name": "4 star", "count": 8100 },
+      { "name": "5 star", "count": 10800 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/plasticine/100/mint.png",
+    "title": "Mint: Manage Your Expenses",
+    "companyName": "FinanceGuru",
+    "id": 15,
+    "description": "Track expenses and manage your budget efficiently.",
+    "size": 55,
+    "reviews": 13200,
+    "ratingAvg": 4.4,
+    "downloads": 2800000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2800 },
+      { "name": "4 star", "count": 4700 },
+      { "name": "5 star", "count": 3100 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/bubbles/100/nike.png",
+    "title": "Nike Training Club: Personal Fitness Coach",
+    "companyName": "HealthTech",
+    "id": 16,
+    "description": "Personalized fitness coaching and workout plans.",
+    "size": 77,
+    "reviews": 19800,
+    "ratingAvg": 4.7,
+    "downloads": 4500000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 3800 },
+      { "name": "4 star", "count": 5400 },
+      { "name": "5 star", "count": 8300 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/dsL76wdj/mindmeister.png",
+    "title": "MindMeister: Visual Brainstorming",
+    "companyName": "IdeaWorks",
+    "id": 17,
+    "description": "Organize thoughts visually with mind maps and diagrams.",
+    "size": 40,
+    "reviews": 9500,
+    "ratingAvg": 4.3,
+    "downloads": 1900000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 2700 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/cute-clipart/64/tripadvisor.png",
+    "title": "TripAdvisor: Explore Destinations",
+    "companyName": "Wanderlust Inc.",
+    "id": 18,
+    "description": "Discover new destinations and travel experiences worldwide.",
+    "size": 65,
+    "reviews": 21000,
+    "ratingAvg": 4.6,
+    "downloads": 5100000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 3600 },
+      { "name": "4 star", "count": 5800 },
+      { "name": "5 star", "count": 11100 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/plasticine/100/linkedin.png",
+    "title": "LinkedIn: Learn to Code & Network",
+    "companyName": "DevAcademy",
+    "id": 19,
+    "description": "Interactive coding lessons and projects for all levels.",
+    "size": 70,
+    "reviews": 24500,
+    "ratingAvg": 4.8,
+    "downloads": 6300000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 3400 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 14500 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/nolan/64/pubg.png",
+    "title": "PUBG Mobile: Play & Compete",
+    "companyName": "FunLabs",
+    "id": 20,
+    "description": "Play games and compete with friends worldwide.",
+    "size": 110,
+    "reviews": 33000,
+    "ratingAvg": 4.5,
+    "downloads": 7200000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1800 },
+      { "name": "3 star", "count": 6300 },
+      { "name": "4 star", "count": 9400 },
+      { "name": "5 star", "count": 10500 }
+    ]
+  }
+]

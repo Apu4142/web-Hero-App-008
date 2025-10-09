@@ -3,6 +3,7 @@ import Home from './../pages/Home';
 import Apps from "../pages/Apps";
 import Installation from './../pages/Installation';
 import MainLayout from "../pages/Layouts/MainLayout";
+import AppDetails from "../pages/AppDetails";
 
 const router = createBrowserRouter([
   {
@@ -21,6 +22,10 @@ const router = createBrowserRouter([
         {
             path: '/installation',
             element: <Installation/>
+        },
+        {
+            path: '/app/:id',
+            element: <AppDetails/>
         },
     ]
   },
