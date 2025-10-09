@@ -6,9 +6,8 @@ import useApps from "../Hooks/useApps";
 import AppCard from "../components/AppCard";
 
 const Home = () => {
-  const { apps, error, loading } = useApps();
+  const { apps} = useApps();
   const featuredApps = apps.slice(0, 8);
- 
 
   return (
     <div className="">
@@ -25,19 +24,19 @@ const Home = () => {
             ideas into digital experiences that truly make an impact.
           </p>
         </div>
-        <div className="flex justify-center items-center font-bold gap-2 mt-4">
-          <div className="btn bg-white px-7 py-6  flex items-center shadow">
+        <div  className="flex justify-center items-center font-bold gap-2 mt-4">
+          <div onClick={() => window.open("https://play.google.com/store/apps/details?id=com.instagram.android", "_blank")} className="btn bg-white px-7 py-6  flex items-center shadow">
             <img
               className=" h-8 w-8 bg-none"
               src="https://i.ibb.co/hJvkD048/play-img.jpg"
               alt=""
             />
-            <NavLink>Google Play</NavLink>
+            <button  
+            >Google Play</button>
           </div>
-
-          <div className="btn bg-white px-7 py-6 flex items-center shadow">
+          <div onClick={() => window.open("https://www.apple.com/app-store/", "_blank")} className="btn bg-white px-7 py-6 flex items-center shadow">
             <img className=" h-8 w-8" src={appStore} alt="" />
-            <NavLink>App Store</NavLink>
+            <button>App Store</button>
           </div>
         </div>
         <div className="mt-8 flex justify-center">
@@ -46,11 +45,11 @@ const Home = () => {
       </div>
 
       <div>
-        <div className=" bg-purple-500 text-white text-center py-12 rounded-2xl">
+        <div className="bg-linear-to-r from-[#6832e4] to-[#9459ef] text-white text-center py-12 rounded-2xl">
           <h1 className="font-bold text-5xl mb-6">
             Trusted by Millions, Built for You
           </h1>
-          <div className="grid grid-cols-3 gap-6  ">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6  ">
             <div>
               <p className="pb-2 text-gray-100 text-sm">Total Downloads</p>
               <p className="pb-2 font-bold text-6xl">29.6M</p>
@@ -84,8 +83,8 @@ const Home = () => {
         </div>
       </div>
 
-        <div className="bg-purple-500 text-2xl font-bold py-2 px-4 text-white text-center border mt-4 rounded-2xl">
-        <Link to={"/apps"}>Show All</Link>
+      <div  className=" text-center   mt-4">
+          <NavLink to={'/apps'} className="btn bg-linear-to-r from-[#6832e4] to-[#9459ef] text-white font-semibold px-8 text-xl rounded-lg">Show All</NavLink>
       </div>
     </div>
   );

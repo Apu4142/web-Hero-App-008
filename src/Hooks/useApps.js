@@ -1,20 +1,29 @@
-import axios from "axios"
-import { useEffect, useState } from "react"
+import axios from "axios";
+import { useEffect, useState } from "react";
 
+const useApps = () => {
+  const [apps, setApps] = useState([]);
+  const [error, setError] = useState(null);
+  const [loading, setLoading] = useState(true);
 
-const useApps = () =>{
-    const [apps,setApps] =useState([])
-    const [error,setError] = useState(null)
-    const [loading,setLoading] = useState(true)
+  useEffect(() => {
+    const fetchApps = async () => {
+      try {
+        setLoading(true);
+        const response = await axios.get("/AppsData.json");
+        setApps(response.data || []);
+      } catch (err) {
+        console.error("Error fetching apps:", err);
+        setError(err.message || "Failed to load apps");
+      } finally {
+        setTimeout(() => setLoading(false), 1000);
+      }
+    };
 
-    useEffect(()=>{
-        setLoading(true)
-        axios('../AppsData.json')
-        .then(data => setApps(data.data))
-        .catch(err => setError(err))
-        .finally(() => setLoading(false))
-    },[])
-    return {apps,error,loading}
-}
+    fetchApps();
+  }, []);
+
+  return { apps, error, loading };
+};
 
 export default useApps;

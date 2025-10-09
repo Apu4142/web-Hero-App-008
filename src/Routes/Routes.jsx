@@ -4,11 +4,13 @@ import Apps from "../pages/Apps";
 import Installation from './../pages/Installation';
 import MainLayout from "../pages/Layouts/MainLayout";
 import AppDetails from "../pages/AppDetails";
+import ErrorPage from "../pages/ErrorPage";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayout/>,
+    errorElement: <ErrorPage/>,
     hydrateFallbackElement: <p>Loading...</p>,
     children:[
         {
@@ -22,11 +24,13 @@ const router = createBrowserRouter([
         {
             path: '/installation',
             element: <Installation/>
+        
         },
         {
             path: '/app/:id',
-            element: <AppDetails/>
+            element: <AppDetails/>,
         },
+      
     ]
   },
 ]);

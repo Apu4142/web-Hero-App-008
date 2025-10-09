@@ -1,14 +1,14 @@
 [
   {
-    "image": "https://img.icons8.com/clouds/100/instagram-new--v3.png",
+    "image": "https://i.ibb.co/8DCP2Thv/instgram.jpg",
     "title": "Instagram: Capture & Share Memories",
     "companyName": "VisionWorks",
     "id": 1,
-    "description": "Capture, edit, and share your best moments instantly.",
+    "description": "Capture, edit, and share your best moments instantly. Connect with friends and followers. Explore trending content daily. Create reels and stories with ease. Use filters and effects to enhance your photos. Share memories privately or publicly. Stay inspired with updates from creators worldwide.",
     "size": 56,
     "reviews": 12400,
     "ratingAvg": 4.6,
-    "downloads": 2900000,
+    "downloads": 2.9,
     "ratings": [
       { "name": "1 star", "count": 400 },
       { "name": "2 star", "count": 600 },
@@ -18,15 +18,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/dusk/64/todoist.png",
+    "image": "https://i.ibb.co/HDCz2bdR/todoist1-logo.png",
     "title": "Todoist: Organize Your Life",
     "companyName": "Orion Systems",
     "id": 2,
-    "description": "Organize your daily life and manage projects effectively.",
+    "description": "Organize your daily life and manage projects effectively. Create tasks and subtasks with deadlines. Set reminders and recurring tasks. Collaborate with teammates efficiently. Track your productivity over time. Use labels and filters for clarity. Stay on top of your to-do list effortlessly.",
     "size": 42,
     "reviews": 9800,
     "ratingAvg": 4.3,
-    "downloads": 1800000,
+    "downloads": 1.8,
     "ratings": [
       { "name": "1 star", "count": 500 },
       { "name": "2 star", "count": 700 },
@@ -36,15 +36,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/plasticine/100/myfitnesspal.png",
+    "image": "https://i.ibb.co/dwRYPm0w/My-Fitness-Pal-Logo.png",
     "title": "MyFitnessPal: Track Your Fitness Progress",
     "companyName": "ActivePulse",
     "id": 3,
-    "description": "Track your workouts and monitor your fitness progress.",
+    "description": "Track your workouts and monitor your fitness progress. Log meals and calories daily. Set personal health and fitness goals. Analyze trends with detailed reports. Integrate with wearable devices seamlessly. Join a community for motivation and tips. Improve your lifestyle with data-driven insights.",
     "size": 80,
     "reviews": 21500,
     "ratingAvg": 4.8,
-    "downloads": 5300000,
+    "downloads": 5.3,
     "ratings": [
       { "name": "1 star", "count": 800 },
       { "name": "2 star", "count": 1200 },
@@ -54,15 +54,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/bubbles/100/evernote.png",
+    "image": "https://i.ibb.co/Q3vYzzjP/evernote.png",
     "title": "Evernote: Quick Notes & Organize Ideas",
     "companyName": "MindWave",
     "id": 4,
-    "description": "Jot down quick notes and organize your ideas effortlessly.",
+    "description": "Jot down quick notes and organize your ideas effortlessly. Save web clippings and documents. Create notebooks for better organization. Use tags to find content quickly. Collaborate with others in real-time. Sync notes across all devices. Capture inspiration anytime, anywhere.",
     "size": 25,
     "reviews": 6400,
     "ratingAvg": 4.1,
-    "downloads": 950000,
+    "downloads": 9.5,
     "ratings": [
       { "name": "1 star", "count": 400 },
       { "name": "2 star", "count": 800 },
@@ -72,15 +72,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/bubbles/100/airbnb.png",
+    "image": "https://i.ibb.co/jX096YW/airbnb.png",
     "title": "Airbnb: Plan Your Perfect Vacation",
     "companyName": "GlobeTrek",
     "id": 5,
-    "description": "Plan and book your perfect vacation on the go.",
+    "description": "Plan and book your perfect vacation on the go. Browse homes, apartments, and experiences. Compare prices and read reviews. Connect with hosts directly. Save favorite listings for later. Use interactive maps to explore locations. Make travel planning simple and stress-free.",
     "size": 60,
     "reviews": 18700,
     "ratingAvg": 4.5,
-    "downloads": 4700000,
+    "downloads": 4.5,
     "ratings": [
       { "name": "1 star", "count": 600 },
       { "name": "2 star", "count": 900 },
@@ -90,15 +90,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/bubbles/100/uber-eats-app.png",
+    "image": "https://i.ibb.co/Gf81nC5C/uber-eats.png",
     "title": "Uber Eats: Discover & Order Delicious Meals",
     "companyName": "EatSmart Inc.",
     "id": 6,
-    "description": "Discover recipes and order food from your favorite restaurants.",
+    "description": "Discover recipes and order food from your favorite restaurants. Browse menus with ease. Track orders in real-time. Save favorite restaurants for quick access. Get personalized recommendations. Earn rewards and discounts. Enjoy meals delivered right to your doorstep.",
     "size": 75,
     "reviews": 35500,
     "ratingAvg": 4.7,
-    "downloads": 6800000,
+    "downloads": 6.8,
     "ratings": [
       { "name": "1 star", "count": 1100 },
       { "name": "2 star", "count": 1300 },
@@ -108,15 +108,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/clouds/100/amazon--v2.png",
+    "image": "https://i.ibb.co/5hBWMSpD/amazon.png",
     "title": "Amazon: Smart Online Shopping",
     "companyName": "UrbanTech",
     "id": 7,
-    "description": "Shop online for thousands of products at unbeatable prices.",
+    "description": "Shop online for thousands of products at unbeatable prices. Compare product reviews and ratings. Enjoy fast shipping options. Track orders easily. Save items to wishlists for later. Access deals and discounts daily. Experience a convenient and reliable shopping platform.",
     "size": 90,
     "reviews": 44200,
     "ratingAvg": 4.4,
-    "downloads": 12500000,
+    "downloads": 1.5,
     "ratings": [
       { "name": "1 star", "count": 1900 },
       { "name": "2 star", "count": 2700 },
@@ -126,15 +126,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/3d-fluency/94/spotify.png",
+    "image": "https://i.ibb.co/C3Tj97jy/Spotify.webp",
     "title": "Spotify: Stream Unlimited Songs",
     "companyName": "HarmonySoft",
     "id": 8,
-    "description": "Stream unlimited songs and create your own playlists.",
+    "description": "Stream unlimited songs and create your own playlists. Discover new music and artists. Share songs with friends easily. Access curated playlists for every mood. Listen offline without interruptions. Personalize your music experience. Enjoy high-quality audio streaming anytime.",
     "size": 95,
     "reviews": 50500,
     "ratingAvg": 4.9,
-    "downloads": 22000000,
+    "downloads": 2.2,
     "ratings": [
       { "name": "1 star", "count": 1000 },
       { "name": "2 star", "count": 1300 },
@@ -144,15 +144,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/external-tal-revivo-green-tal-revivo/36/external-coursera-an-online-learning-platform-offers-massive-open-courses-logo-green-tal-revivo.png",
+    "image": "https://i.ibb.co/FbdW01dn/coursera-1.png",
     "title": "Coursera: Online Courses & Certifications",
     "companyName": "SmartEd",
     "id": 9,
-    "description": "Access hundreds of online courses and certifications.",
+    "description": "Access hundreds of online courses and certifications. Learn from top universities and instructors. Complete projects and earn certificates. Study at your own pace with flexible schedules. Engage with a community of learners. Track your progress with dashboards. Gain skills that advance your career and personal growth.",
     "size": 68,
     "reviews": 29900,
     "ratingAvg": 4.6,
-    "downloads": 4100000,
+    "downloads": 5.2,
     "ratings": [
       { "name": "1 star", "count": 800 },
       { "name": "2 star", "count": 1100 },
@@ -162,15 +162,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/external-tal-revivo-tritone-tal-revivo/32/external-save-your-coins-to-closed-based-technology-crypto-tritone-tal-revivo.png",
+    "image": "https://i.ibb.co/whRNM5gh/coinbase.png",
     "title": "Coinbase: Secure Crypto Management",
     "companyName": "BlockSecure",
     "id": 10,
-    "description": "Securely buy, sell, and manage your cryptocurrency portfolio.",
+    "description": "Securely buy, sell, and manage your cryptocurrency portfolio. Track market trends in real-time. Receive instant price alerts. Protect your assets with advanced security features. Access a variety of coins and tokens. Learn about blockchain and crypto safely. Make informed trading decisions with confidence.",
     "size": 85,
     "reviews": 22300,
     "ratingAvg": 4.2,
-    "downloads": 3600000,
+    "downloads": 3.6,
     "ratings": [
       { "name": "1 star", "count": 1400 },
       { "name": "2 star", "count": 1900 },
@@ -180,15 +180,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/dusk/64/small-smile.png",
+    "image": "https://i.ibb.co/YFMf3PLz/Headspace1234.png",
     "title": "Headspace: Meditation & Mindfulness",
     "companyName": "CalmSpace",
     "id": 11,
-    "description": "Meditation and mindfulness for a calmer, happier you.",
+    "description": "Meditation and mindfulness for a calmer, happier you. Follow guided sessions daily. Reduce stress and improve focus. Track your meditation streaks and progress. Learn mindful breathing and techniques. Access sleep sounds and bedtime exercises. Cultivate a healthier mental state over time.",
     "size": 48,
     "reviews": 15700,
     "ratingAvg": 4.8,
-    "downloads": 5100000,
+    "downloads": 5.1,
     "ratings": [
       { "name": "1 star", "count": 400 },
       { "name": "2 star", "count": 600 },
@@ -198,15 +198,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/plasticine/100/accuweather.png",
+    "image": "https://i.ibb.co/zhcLj9D0/Accu-Weather-Logo-1200x900-cropped.jpg",
     "title": "AccuWeather: Real-Time Weather Updates",
     "companyName": "SkyTech",
     "id": 12,
-    "description": "Get real-time weather updates and forecasts worldwide.",
+    "description": "Get real-time weather updates and forecasts worldwide. Receive severe weather alerts instantly. Check hourly and weekly forecasts. View radar maps and climate trends. Customize locations for personalized info. Access detailed weather news and videos. Plan your day safely and efficiently.",
     "size": 30,
     "reviews": 9100,
     "ratingAvg": 4.0,
-    "downloads": 2200000,
+    "downloads": 2.8,
     "ratings": [
       { "name": "1 star", "count": 900 },
       { "name": "2 star", "count": 1200 },
@@ -216,15 +216,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/plasticine/100/kindle.png",
+    "image": "https://i.ibb.co/HTHGLFFJ/kindle-18933.png",
     "title": "Kindle: Read & Discover Books",
     "companyName": "Readify",
     "id": 13,
-    "description": "Read and discover thousands of books across all genres.",
+    "description": "Read and discover thousands of books across all genres. Customize fonts, backgrounds, and layouts. Sync your books across devices. Highlight, annotate, and bookmark pages. Access free samples before buying. Enjoy Kindle-exclusive content and recommendations. Build your personal digital library effortlessly.",
     "size": 88,
     "reviews": 18400,
     "ratingAvg": 4.7,
-    "downloads": 3900000,
+    "downloads": 3.9,
     "ratings": [
       { "name": "1 star", "count": 500 },
       { "name": "2 star", "count": 900 },
@@ -234,15 +234,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/color/48/snapseed.png",
-    "title": "Snapseed: Advanced Editing Tools",
+    "image": "https://i.ibb.co/fzKY4QTL/vecteezy-snapseed-by-google-17396810.png",
+    "title": "Snapseed : Advanced Editing Tools",
     "companyName": "PixelLabs",
     "id": 14,
-    "description": "Professional photo editing with advanced tools and filters.",
+    "description": "Professional photo editing with advanced tools and filters. Adjust colors, brightness, and contrast. Crop, rotate, and straighten images easily. Apply creative effects and styles. Remove unwanted objects seamlessly. Save and share edits instantly. Enhance photos like a pro on your mobile device.",
     "size": 120,
     "reviews": 27000,
     "ratingAvg": 4.5,
-    "downloads": 6200000,
+    "downloads": 6.2,
     "ratings": [
       { "name": "1 star", "count": 1200 },
       { "name": "2 star", "count": 1600 },
@@ -252,15 +252,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/plasticine/100/mint.png",
+    "image": "https://i.ibb.co/7tcNZLHB/mint-icon-250x250-3.webp",
     "title": "Mint: Manage Your Expenses",
     "companyName": "FinanceGuru",
     "id": 15,
-    "description": "Track expenses and manage your budget efficiently.",
+    "description": "Track expenses and manage your budget efficiently. Connect bank accounts securely. Categorize and tag transactions automatically. Set financial goals and alerts. View spending trends with charts. Get tips to save money effectively. Make smarter financial decisions every day.",
     "size": 55,
     "reviews": 13200,
     "ratingAvg": 4.4,
-    "downloads": 2800000,
+    "downloads": 2.8,
     "ratings": [
       { "name": "1 star", "count": 600 },
       { "name": "2 star", "count": 1000 },
@@ -270,15 +270,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/bubbles/100/nike.png",
+    "image": "https://i.ibb.co/ccvZJ7KS/5c2a747a-c61f-44e1-9da9-2065391b92fa.webp",
     "title": "Nike Training Club: Personal Fitness Coach",
     "companyName": "HealthTech",
     "id": 16,
-    "description": "Personalized fitness coaching and workout plans.",
+    "description": "Personalized fitness coaching and workout plans. Access workouts for all levels and goals. Track progress and achievements. Follow video tutorials with expert guidance. Set reminders to stay consistent. Integrate with health apps for data tracking. Achieve fitness goals with structured programs.",
     "size": 77,
     "reviews": 19800,
     "ratingAvg": 4.7,
-    "downloads": 4500000,
+    "downloads": 4.3,
     "ratings": [
       { "name": "1 star", "count": 700 },
       { "name": "2 star", "count": 1200 },
@@ -292,11 +292,11 @@
     "title": "MindMeister: Visual Brainstorming",
     "companyName": "IdeaWorks",
     "id": 17,
-    "description": "Organize thoughts visually with mind maps and diagrams.",
+    "description": "Organize thoughts visually with mind maps and diagrams. Collaborate with teams in real-time. Add notes, links, and attachments to ideas. Color-code branches for clarity. Track project progress visually. Export mind maps to multiple formats. Boost creativity and productivity effortlessly.",
     "size": 40,
     "reviews": 9500,
     "ratingAvg": 4.3,
-    "downloads": 1900000,
+    "downloads": 1.9,
     "ratings": [
       { "name": "1 star", "count": 400 },
       { "name": "2 star", "count": 800 },
@@ -306,15 +306,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/cute-clipart/64/tripadvisor.png",
+    "image": "https://i.ibb.co/btn213L/tripadvisor.png",
     "title": "TripAdvisor: Explore Destinations",
     "companyName": "Wanderlust Inc.",
     "id": 18,
-    "description": "Discover new destinations and travel experiences worldwide.",
+    "description": "Discover new destinations and travel experiences worldwide. Read reviews and travel tips from other travelers. Compare prices for hotels, flights, and restaurants. Plan your itinerary with interactive maps. Save favorite places for easy access. Share your own experiences and photos. Make every trip memorable and stress-free.",
     "size": 65,
     "reviews": 21000,
     "ratingAvg": 4.6,
-    "downloads": 5100000,
+    "downloads": 5.7,
     "ratings": [
       { "name": "1 star", "count": 500 },
       { "name": "2 star", "count": 900 },
@@ -324,15 +324,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/plasticine/100/linkedin.png",
+    "image": "https://i.ibb.co/7JDrM0y5/linkedin.png",
     "title": "LinkedIn: Learn to Code & Network",
     "companyName": "DevAcademy",
     "id": 19,
-    "description": "Interactive coding lessons and projects for all levels.",
+    "description": "Interactive coding lessons and projects for all levels. Connect with professionals worldwide. Build a portfolio of completed projects. Receive personalized learning paths. Track progress with analytics. Join groups and communities for collaboration. Advance your career with networking opportunities.",
     "size": 70,
     "reviews": 24500,
     "ratingAvg": 4.8,
-    "downloads": 6300000,
+    "downloads": 6.4,
     "ratings": [
       { "name": "1 star", "count": 600 },
       { "name": "2 star", "count": 900 },
@@ -342,15 +342,15 @@
     ]
   },
   {
-    "image": "https://img.icons8.com/nolan/64/pubg.png",
+    "image": "https://i.ibb.co/sprtvsdx/PUBG-Logo-2017.jpg",
     "title": "PUBG Mobile: Play & Compete",
     "companyName": "FunLabs",
     "id": 20,
-    "description": "Play games and compete with friends worldwide.",
+    "description": "Play games and compete with friends worldwide. Join multiplayer battles and tournaments. Customize characters and weapons. Explore diverse maps and environments. Communicate with teammates via chat and voice. Unlock achievements and rewards. Improve skills and enjoy competitive gameplay daily.",
     "size": 110,
     "reviews": 33000,
     "ratingAvg": 4.5,
-    "downloads": 7200000,
+    "downloads": 7.2,
     "ratings": [
       { "name": "1 star", "count": 1200 },
       { "name": "2 star", "count": 1800 },
