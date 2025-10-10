@@ -15,7 +15,7 @@ const Home = () => {
         <div className="text-center">
           <h1 className="text-center font-bold text-5xl">
             We Build <br />{" "}
-            <span className=" text-purple-500 font-extrabold">Productive</span>{" "}
+            <span className=" text-[#804ee8] font-extrabold">Productive</span>{" "}
             Apps
           </h1>
           <p className="mt-3 text-gray-500 text-sm font-sans">
@@ -83,7 +83,7 @@ const Home = () => {
         </div>
       </div>
 
-      <div  className=" text-center   mt-4">
+      <div  className=" text-center   mt-8">
           <NavLink to={'/apps'} className="btn bg-linear-to-r from-[#6832e4] to-[#9459ef] text-white font-semibold px-8 text-xl rounded-lg">Show All</NavLink>
       </div>
     </div>

@@ -1,4 +1,3 @@
-
 import React from "react";
 import {
   BarChart,
@@ -10,7 +9,6 @@ import {
   ResponsiveContainer,
   Legend,
 } from "recharts";
-
 
 const appData = {
   ratings: [
@@ -30,11 +28,10 @@ const RatingsChart = () => {
       <h2 style={{ textAlign: "center", marginBottom: 20 }}>
         Ratings Overview
       </h2>
-
       <ResponsiveContainer width="100%" height="100%">
         <BarChart
           data={ratings}
-          layout="vertical" 
+          layout="vertical"
           margin={{ top: 20, right: 40, left: 40, bottom: 20 }}
         >
           <CartesianGrid strokeDasharray="3 3" horizontal={false} />
@@ -42,7 +39,7 @@ const RatingsChart = () => {
           <YAxis type="category" dataKey="name" width={80} />
           <Tooltip />
           <Legend />
-          <Bar dataKey="count" fill="#82ca9d" radius={[0, 6, 6, 0]} />
+          <Bar dataKey="count" fill="#ff8811" radius={[0, 6, 6, 0]} />
         </BarChart>
       </ResponsiveContainer>
     </div>

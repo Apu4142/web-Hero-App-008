@@ -43,6 +43,10 @@ const Installation = () => {
 
   return (
     <div>
+      <div className='text-center'>
+         <h1 className='font-bold text-3xl mb-2'>Your Installed Apps</h1>
+         <p className='text-gray-500 text-sm mb-4'>Explore All Trending Apps on the Market developed by us</p>
+      </div>
       <div className="flex justify-between items-center py-4">
         <h1 className="text-3xl font-bold">
           Install{' '}
@@ -66,10 +70,10 @@ const Installation = () => {
       {sortedApp.map((a) => (
         <div
           key={a.id}
-          className="flex items-center justify-between gap-4 bg-gray-100 px-2 md:px-6 py-4 rounded-lg mb-3"
-        >
+          className="flex items-center justify-between gap-4  px-2 md:px-6 py-4 rounded-lg mb-3 bg-white"
+          >
           <div className="flex items-center gap-4">
-            <div className="w-15 h-15 md:w-20 md:h-20 bg-gray-300 rounded-lg flex-shrink-0">
+            <div className="w-15 h-15 md:w-24 md:h-22 bg-gray-300 rounded-lg flex-shrink-0 p-1">
               <img
                 className="w-full h-full object-cover rounded-lg"
                 src={a.image}
@@ -78,7 +82,7 @@ const Installation = () => {
             </div>
 
             <div>
-              <h3 className="text-[10px] md:font-semibold text-lg mb-2">
+              <h3 className="text-[15px] text-xl mb-2 font-semibold ">
                 {a.title}
               </h3>
 
@@ -93,7 +97,7 @@ const Installation = () => {
                   <span className="font-medium">{a.ratingAvg}</span>
                 </div>
 
-                <div className="text-gray-600">
+                <div className="text-gray-600 font-semibold">
                   <span>{a.size} MB</span>
                 </div>
               </div>

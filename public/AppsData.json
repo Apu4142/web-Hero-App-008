@@ -108,7 +108,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/5hBWMSpD/amazon.png",
+    "image": "https://i.ibb.co/QjXtNBwv/amazon-icon.png",
     "title": "Amazon: Smart Online Shopping",
     "companyName": "UrbanTech",
     "id": 7,
@@ -324,7 +324,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/7JDrM0y5/linkedin.png",
+    "image": "https://i.ibb.co/tpfyT4dG/vecteezy-linkedin-3d-illustration-50089794.png",
     "title": "LinkedIn: Learn to Code & Network",
     "companyName": "DevAcademy",
     "id": 19,
@@ -342,7 +342,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/sprtvsdx/PUBG-Logo-2017.jpg",
+    "image": "https://i.ibb.co/Nd8RmnkK/66702b2b8632a3f88322937d-pubg-small-new.webp",
     "title": "PUBG Mobile: Play & Compete",
     "companyName": "FunLabs",
     "id": 20,
@@ -357,6 +357,150 @@
       { "name": "3 star", "count": 6300 },
       { "name": "4 star", "count": 9400 },
       { "name": "5 star", "count": 10500 }
+    ]
+  },
+   {
+    "image": "https://i.ibb.co/27W0GD4M/vecteezy-threads-logo-with-different-colors-and-threads-phone-icon-27206085.png",
+    "title": "Threads: Social Conversations",
+    "companyName": "Meta Platforms",
+    "id": 21,
+    "description": "Join meaningful conversations and stay updated with friends. Share photos, videos, and posts instantly. Discover trending topics and communities. Engage with creators and influencers easily. Receive real-time notifications for updates. Use privacy controls to manage interactions. Stay connected and inspired daily.",
+    "size": 65,
+    "reviews": 12000,
+    "ratingAvg": 4.5,
+    "downloads": 3.1,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 4500 },
+      { "name": "5 star", "count": 5500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/j9mSj1jd/bereal.png",
+    "title": "BeReal: Capture Real Moments",
+    "companyName": "BeReal Inc.",
+    "id": 22,
+    "description": "Share authentic photos in real-time with friends. Get notified daily to post your moment. Discover what friends are doing instantly. Engage with minimal filters and distractions. Build a more genuine social media experience. Explore trending moments globally. Connect without pressure or pretension.",
+    "size": 50,
+    "reviews": 9000,
+    "ratingAvg": 4.3,
+    "downloads": 2.5,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 5000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/3yt86wXR/vecteezy-capcut-logo-square-rounded-capcut-logo-capcut-logo-free-67065640.png",
+    "title": "CapCut: Video Editing Made Easy",
+    "companyName": "ByteDance",
+    "id": 23,
+    "description": "Edit videos professionally on your mobile. Add effects, transitions, and music. Trim, merge, and speed up clips easily. Export high-quality videos for social media. Access trending templates and filters. Collaborate and share with friends seamlessly. Unlock creative tools to make your content stand out.",
+    "size": 110,
+    "reviews": 42000,
+    "ratingAvg": 4.8,
+    "downloads": 9.0,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 6000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 23000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/gMNFpXhd/chatgpt-icon.png",
+    "title": "ChatGPT: AI Assistant",
+    "companyName": "OpenAI",
+    "id": 24,
+    "description": "Get instant AI-powered answers to your questions. Generate text, ideas, and code efficiently. Chat naturally with advanced AI models. Improve productivity with personalized suggestions. Summarize documents or create content. Integrate with apps and tools easily. Explore limitless AI capabilities daily.",
+    "size": 95,
+    "reviews": 38000,
+    "ratingAvg": 4.9,
+    "downloads": 7.5,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 8500 },
+      { "name": "5 star", "count": 26500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/1YPRcjKj/vecteezy-discord-3d-icon-16639991.png",
+    "title": "Discord: Chat & Community",
+    "companyName": "Discord Inc.",
+    "id": 25,
+    "description": "Join communities and chat via text, voice, and video. Create servers for friends, gaming, or interests. Share media and links seamlessly. Organize events and meetups effortlessly. Customize notifications and roles. Discover new communities worldwide. Stay connected with people who share your passions.",
+    "size": 80,
+    "reviews": 47000,
+    "ratingAvg": 4.7,
+    "downloads": 8.2,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 13000 },
+      { "name": "5 star", "count": 27700 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/VdbK5Ds/vecteezy-tiktok-logo-png-tikok-icon-transparent-png-tikok-app-logo-png-18930463.png",
+    "title": "TikTok: Short Videos & Trends",
+    "companyName": "ByteDance",
+    "id": 26,
+    "description": "Watch trending short videos and create your own. Discover new content every day. Use filters, effects, and music easily. Follow creators and interact with their content. Share videos with friends across platforms. Participate in viral challenges. Explore endless entertainment anytime, anywhere.",
+    "size": 120,
+    "reviews": 85000,
+    "ratingAvg": 4.8,
+    "downloads": 12.0,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 45500 }
+    ]
+},
+{
+  "image": "https://i.ibb.co/VYmRk2YV/unnamed.png",
+  "title": "Free Fire: Battle Royale Adventure",
+  "companyName": "Garena International",
+  "id": 27,
+  "description": "Jump into intense Battle Royale matches with players worldwide. Choose characters with unique abilities. Collect weapons, gear, and items strategically. Explore dynamic maps and hidden locations. Team up with friends and communicate in real-time. Complete missions and unlock rewards. Compete in tournaments and improve your skills daily.",
+  "size": 100,
+  "reviews": 60000,
+  "ratingAvg": 4.9,
+  "downloads": 10.5,
+  "ratings": [
+    { "name": "1 star", "count": 1200 },
+    { "name": "2 star", "count": 1500 },
+    { "name": "3 star", "count": 7000 },
+    { "name": "4 star", "count": 16000 },
+    { "name": "5 star", "count": 35300 }
+  ]
+ },
+ {
+    "image": "https://i.ibb.co/Wp5Cw773/wa-whatsapp-icon.png",
+    "title": "WhatsApp: Chat & Video Call",
+    "companyName": "Meta Platforms",
+    "id": 28,
+    "description": "Send messages, voice notes, and media instantly. Make high-quality voice and video calls. Create groups to stay connected with friends. Use encryption for secure communication. Share live locations and status updates. Backup chats across devices. Connect globally with family, friends, and colleagues.",
+    "size": 60,
+    "reviews": 90000,
+    "ratingAvg": 4.8,
+    "downloads": 15.0,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 52000 }
     ]
   }
 ]

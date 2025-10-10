@@ -50,7 +50,7 @@ const Navbar = () => {
           </div>
           <Link className='flex items-center' to={'/'}>
             <img className='h-10 w-10' src={logoImg} alt="Hero.io Logo" />
-            <p className="font-bold text-2xl ml-2 text-purple-700">HERO.IO</p>
+            <p className="font-bold text-2xl ml-2 text-[#804ee8]">HERO.IO</p>
           </Link>
         </div>
 

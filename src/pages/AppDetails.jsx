@@ -49,9 +49,9 @@ const AppDetails = () => {
   };
 
   return (
-    <div className="p-4 md:p-6">
-      <div className="flex flex-col md:flex-row items-center md:items-start gap-6 border-2 border-gray-300 rounded-2xl shadow-xl p-4 md:p-6 max-w-6xl mx-auto bg-white">
-        <div className="flex-shrink-0 mb-4 md:mb-0">
+    <div className="p-4 md:p-6 ">
+      <div className="flex flex-col md:flex-row items-center md:items-start gap-6 border-b-2 border-gray-200  p-4 md:p-6 max-w-6xl mx-auto ">
+        <div className="flex-shrink-0 mb-4 md:mb-0 shadow bg-white p-3 rounded-sm">
           <img
             className="w-40 h-40 mx-auto md:w-[250px] md:h-[250px] object-contain"
             src={image}
@@ -59,21 +59,23 @@ const AppDetails = () => {
           />
         </div>
 
-        <div className="text-center md:text-left md:flex-1">
-          <p className="font-bold text-xl md:text-2xl pb-1">{title}</p>
-          <p className="text-gray-600 pb-4 text-sm md:text-base">
+        <div className="text-center md:text-left md:flex-1 ">
+         <div className="border-b-2 border-gray-200 mb-5">
+           <p className="font-bold text-xl md:text-2xl pb-1">{title}</p>
+          <p className="text-gray-600 pb-4 text-sm font-sm md:text-base">
             Developed by{" "}
-            <span className="text-blue-600 font-semibold">{companyName}</span>
+            <span className="text-purple-700 font-semibold underline-offset-auto">{companyName}</span>
           </p>
+         </div>
 
           <div className="flex justify-center md:justify-start flex-wrap gap-6 pb-6">
-            <div className="flex flex-col items-center">
+            <div className="flex flex-col items-center mr-4">
               <img className="w-8 h-8 mb-2" src={download} alt="Downloads" />
               <p className="text-sm text-gray-600 mb-1">Downloads</p>
-              <p className="font-bold text-lg md:text-xl">{downloads}</p>
+              <p className="font-bold text-lg md:text-xl">{downloads} M</p>
             </div>
 
-            <div className="flex flex-col items-center">
+            <div className="flex flex-col items-center mr-4">
               <img className="w-8 h-8 mb-2" src={star} alt="Rating" />
               <p className="text-sm text-gray-600 mb-1">Average Ratings</p>
               <p className="font-bold text-lg md:text-xl">{ratingAvg}</p>
